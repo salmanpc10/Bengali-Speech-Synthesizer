@@ -1,0 +1,5 @@
+{
+  "name": "Bengali Motivational TTS",
+  "description": "An application that uses the Gemini API to convert a motivational Bengali text into confident, spoken audio. It provides a simple interface to play and stop the generated speech.",
+  "requestFramePermissions": []
+}
